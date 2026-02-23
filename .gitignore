@@ -1,0 +1,13 @@
+# Backups and Junk
+extra/
+New folder/
+.vscode/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
+
+# Large files
+img/*.pdf
+img/kunal.pdf
